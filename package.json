@@ -1,0 +1,23 @@
+{
+  "name": "dsh-compaction-optimization",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fix the issue where dsh-compaction-basic generates overly short summaries: turn the summary into a handoff suited to a bot, and let the bot edit that handoff the way it would edit a file.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./engine": "./lib/engine.js",
+    "./handoff": "./lib/handoff.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

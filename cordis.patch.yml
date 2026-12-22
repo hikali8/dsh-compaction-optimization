@@ -1,0 +1,4 @@
+# dsh-compaction-optimization bundle patch: insert the host patcher row.
+- insert:
+    - id: compaction-optimization
+      name: dsh-compaction-optimization
